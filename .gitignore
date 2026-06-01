@@ -1,0 +1,19 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.wrangler/
+.superpowers/
+
+# Local OS/editor files
+.DS_Store
+
+# Local QA screenshots
+*-local.png
+*-local-*.png
+timeline-mobile.png

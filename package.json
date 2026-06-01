@@ -1,0 +1,40 @@
+{
+  "name": "goal-journal-offline-pwa",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint eslint.config.js vite.config.ts src scripts worker public/service-worker.js",
+    "deploy": "npm run build && npx wrangler pages deploy dist --project-name goal-journal-offline-pwa --branch main",
+    "push:keys": "node scripts/generate-vapid.mjs",
+    "push:deploy": "npx wrangler deploy --config wrangler.push.jsonc"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.87.1",
+    "dexie": "^4.2.2",
+    "lucide-react": "^0.562.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.1",
+    "@types/node": "^25.0.0",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "eslint": "^9.39.1",
+    "fake-indexeddb": "^6.2.5",
+    "jsdom": "^27.3.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.50.0",
+    "vite": "^7.3.0",
+    "vitest": "^4.0.16"
+  }
+}

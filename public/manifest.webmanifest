@@ -1,0 +1,16 @@
+{
+  "name": "Goal Journal",
+  "short_name": "Goals",
+  "description": "A cloud-synced goal journal with device backup, reminders, and task history.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#3f6f5e",
+  "icons": [
+    {
+      "src": "/pwa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "goal-journal-push-worker",
+  "main": "worker/push-worker.ts",
+  "compatibility_date": "2026-05-20",
+  "triggers": {
+    "crons": ["* * * * *"]
+  },
+  "vars": {
+    "SUPABASE_URL": "https://your-project-ref.supabase.co",
+    "VAPID_PUBLIC_KEY": "your_vapid_public_key_here",
+    "VAPID_SUBJECT": "https://your-production-domain.example"
+  }
+}
